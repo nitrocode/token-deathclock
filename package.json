@@ -23,8 +23,8 @@
     "@playwright/test": "1.66.1",
     "@types/js-yaml": "4.0.9",
     "esbuild": "0.28.2",
-    "jest": "30.3.0",
-    "jest-environment-jsdom": "30.4.1",
+    "jest": "30.5.2",
+    "jest-environment-jsdom": "30.5.2",
     "js-yaml": "4.3.3",
     "serve": "14.2.8",
     "typescript": "6.0.3"
